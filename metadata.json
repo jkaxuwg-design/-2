@@ -1,0 +1,7 @@
+{
+  "name": "万辞王 v2.0",
+  "description": "Unleash your workplace toxicity. AI-powered roasting, sanity tracking, and resonance fields. Design Language: Acid Fluid Dreamcore.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
